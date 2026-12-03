@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 03/12/2026
 
 ## AIM:
 
@@ -20,10 +20,10 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-###   1. Draw a horizontal line AD of length 120 mm. 
-###   2. At A, Draw a line AB of length 30 mm at an angle of 600 
-###   3. With B as centre, BC = AD = 120mm draw an arc 
-###   4. With D as centre, CD = 60 mm draw another arc 
+###   1. Draw a horizontal line AD of length 80 mm. 
+###   2. At A, Draw a line AB of length 40 mm at an angle of 62 
+###   3. With B as centre, BC = AD = 80 mm draw an arc 
+###   4. With D as centre, CD = 80 mm draw another arc 
 ###   5. Join BC and DC 
 
 <img width="974" height="522" alt="Screenshot 2026-12-03 103641" src="https://github.com/user-attachments/assets/18483e30-9483-4d4b-88f0-0094fd48cb13" />
