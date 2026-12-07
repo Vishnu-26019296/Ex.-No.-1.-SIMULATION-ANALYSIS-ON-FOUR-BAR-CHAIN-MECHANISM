@@ -27,16 +27,13 @@
 ###   5. Join BC and DC 
 ###   6.This experiment is done by virtual labs
 
+## Output:
+
 <img width="974" height="522" alt="Screenshot 2026-12-03 103641" src="https://github.com/user-attachments/assets/18483e30-9483-4d4b-88f0-0094fd48cb13" />
 
 <img width="957" height="388" alt="Screenshot 2026-12-03 103712" src="https://github.com/user-attachments/assets/834d4055-1f89-42d3-b636-ded065d4fcf9" />
 
 <img width="991" height="421" alt="Screenshot 2026-12-03 103728" src="https://github.com/user-attachments/assets/f70849c8-d3e3-44bd-8aec-2c0f9e7272f6" />
-
-
-
-## Output:
-
 
 ### Name: Vishnu S
 ### Register Number:26019296 
